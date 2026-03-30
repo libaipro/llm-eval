@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025-2026 全球大模型评测报告</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">LLM<span>Eval</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">首页</a></li>
+                <li><a href="#models">模型评测</a></li>
+                <li><a href="#comparison">对比分析</a></li>
+                <li><a href="#radar">能力雷达</a></li>
+                <li><a href="#summary">总结</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="hero" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>2025-2026 全球大模型评测报告</h1>
+            <p class="hero-subtitle">深度解析五大顶尖 AI 大语言模型的能力、优势与适用场景</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">评测模型</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">6</span>
+                    <span class="stat-label">评测维度</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">2026</span>
+                    <span class="stat-label">最新数据</span>
+                </div>
+            </div>
+            <a href="#models" class="cta-btn">查看评测详情</a>
+        </div>
+    </section>
+
+    <!-- 模型卡片 -->
+    <section id="models" class="models-section">
+        <div class="container">
+            <h2 class="section-title">五大模型深度评测</h2>
+            <p class="section-desc">点击卡片查看详细评测信息</p>
+
+            <div class="models-grid">
+                <!-- Claude -->
+                <div class="model-card" data-model="claude">
+                    <div class="card-header claude-gradient">
+                        <div class="model-icon">C</div>
+                        <h3>Claude</h3>
+                        <span class="model-company">Anthropic</span>
+                        <span class="model-version">Opus 4.6 / Sonnet 4.6</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="score-badge">综合评分 <strong>9.2</strong>/10</div>
+                        <ul class="feature-list">
+                            <li><span class="tag tag-green">代码能力极强</span></li>
+                            <li><span class="tag tag-blue">200K 长上下文</span></li>
+                            <li><span class="tag tag-purple">AI 安全领先</span></li>
+                            <li><span class="tag tag-orange">Agent 能力突出</span></li>
+                        </ul>
+                        <p class="card-desc">以 AI 安全为核心理念，在代码生成、长文档理解和自主任务执行方面业界领先。</p>
+                        <div class="mini-bars">
+                            <div class="mini-bar-item">
+                                <span>代码能力</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:96%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>推理能力</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:92%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>安全性</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:95%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>中文能力</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:88%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GPT-4o -->
+                <div class="model-card" data-model="gpt">
+                    <div class="card-header gpt-gradient">
+                        <div class="model-icon">G</div>
+                        <h3>GPT-4o / o3</h3>
+                        <span class="model-company">OpenAI</span>
+                        <span class="model-version">GPT-4o / o3</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="score-badge">综合评分 <strong>9.0</strong>/10</div>
+                        <ul class="feature-list">
+                            <li><span class="tag tag-green">生态最完善</span></li>
+                            <li><span class="tag tag-blue">多模态原生</span></li>
+                            <li><span class="tag tag-purple">用户基数最大</span></li>
+                            <li><span class="tag tag-orange">企业级部署成熟</span></li>
+                        </ul>
+                        <p class="card-desc">拥有最大的开发者生态和用户基础，多模态能力原生支持，企业级服务最成熟。</p>
+                        <div class="mini-bars">
+                            <div class="mini-bar-item">
+                                <span>代码能力</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:90%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>推理能力</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:91%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>生态完善</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:97%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>中文能力</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:87%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gemini -->
+                <div class="model-card" data-model="gemini">
+                    <div class="card-header gemini-gradient">
+                        <div class="model-icon">G</div>
+                        <h3>Gemini</h3>
+                        <span class="model-company">Google DeepMind</span>
+                        <span class="model-version">2.5 Pro / Flash</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="score-badge">综合评分 <strong>8.8</strong>/10</div>
+                        <ul class="feature-list">
+                            <li><span class="tag tag-green">100万 tokens 上下文</span></li>
+                            <li><span class="tag tag-blue">Google 生态整合</span></li>
+                            <li><span class="tag tag-purple">多模态原生架构</span></li>
+                            <li><span class="tag tag-orange">Flash 极致性价比</span></li>
+                        </ul>
+                        <p class="card-desc">拥有业界最长上下文窗口，与 Google 生态深度整合，Flash 版本性价比极高。</p>
+                        <div class="mini-bars">
+                            <div class="mini-bar-item">
+                                <span>代码能力</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:85%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>长文档处理</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:98%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>多模态</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:93%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>中文能力</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:80%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DeepSeek -->
+                <div class="model-card" data-model="deepseek">
+                    <div class="card-header deepseek-gradient">
+                        <div class="model-icon">D</div>
+                        <h3>DeepSeek</h3>
+                        <span class="model-company">深度求索</span>
+                        <span class="model-version">V3 / R1</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="score-badge">综合评分 <strong>8.7</strong>/10</div>
+                        <ul class="feature-list">
+                            <li><span class="tag tag-green">完全开源</span></li>
+                            <li><span class="tag tag-blue">极致性价比</span></li>
+                            <li><span class="tag tag-purple">推理链透明</span></li>
+                            <li><span class="tag tag-orange">中文能力顶尖</span></li>
+                        </ul>
+                        <p class="card-desc">以极低成本达到顶尖水平，完全开源推动行业发展，中文能力出类拔萃。</p>
+                        <div class="mini-bars">
+                            <div class="mini-bar-item">
+                                <span>代码能力</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:87%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>推理能力</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:90%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>性价比</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:98%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>中文能力</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:96%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Llama -->
+                <div class="model-card" data-model="llama">
+                    <div class="card-header llama-gradient">
+                        <div class="model-icon">L</div>
+                        <h3>Llama 4</h3>
+                        <span class="model-company">Meta</span>
+                        <span class="model-version">Llama 4 系列</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="score-badge">综合评分 <strong>8.5</strong>/10</div>
+                        <ul class="feature-list">
+                            <li><span class="tag tag-green">开源社区最大</span></li>
+                            <li><span class="tag tag-blue">本地部署友好</span></li>
+                            <li><span class="tag tag-purple">商业许可友好</span></li>
+                            <li><span class="tag tag-orange">高度可定制</span></li>
+                        </ul>
+                        <p class="card-desc">拥有最大的开源社区生态，支持多种部署方式，商业友好许可证降低采用门槛。</p>
+                        <div class="mini-bars">
+                            <div class="mini-bar-item">
+                                <span>代码能力</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:82%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>可定制性</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:96%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>社区生态</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:95%"></div></div>
+                            </div>
+                            <div class="mini-bar-item">
+                                <span>中文能力</span>
+                                <div class="mini-bar"><div class="mini-bar-fill" style="width:78%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 对比表格 -->
+    <section id="comparison" class="comparison-section">
+        <div class="container">
+            <h2 class="section-title">全维度对比分析</h2>
+            <p class="section-desc">横向对比各模型核心指标</p>
+            <div class="table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>评测维度</th>
+                            <th class="claude-col">Claude</th>
+                            <th class="gpt-col">GPT-4o/o3</th>
+                            <th class="gemini-col">Gemini</th>
+                            <th class="deepseek-col">DeepSeek</th>
+                            <th class="llama-col">Llama 4</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="dim-label">开发商</td>
+                            <td>Anthropic</td>
+                            <td>OpenAI</td>
+                            <td>Google</td>
+                            <td>深度求索</td>
+                            <td>Meta</td>
+                        </tr>
+                        <tr>
+                            <td class="dim-label">是否开源</td>
+                            <td><span class="badge badge-closed">闭源</span></td>
+                            <td><span class="badge badge-closed">闭源</span></td>
+                            <td><span class="badge badge-closed">闭源</span></td>
+                            <td><span class="badge badge-open">开源</span></td>
+                            <td><span class="badge badge-open">开源</span></td>
+                        </tr>
+                        <tr>
+                            <td class="dim-label">最强领域</td>
+                            <td>代码 / 安全</td>
+                            <td>生态 / 通用</td>
+                            <td>多模态 / 长文</td>
+                            <td>性价比 / 推理</td>
+                            <td>开源 / 部署</td>
+                        </tr>
+                        <tr>
+                            <td class="dim-label">代码能力</td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9733;&#9733;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9733;&#9734;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9733;&#9734;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9733;&#9734;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9734;&#9734;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="dim-label">中文能力</td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9733;&#9734;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9733;&#9734;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9734;&#9734;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9733;&#9733;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9734;&#9734;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="dim-label">API 价格</td>
+                            <td><span class="price-tag price-mid">中等</span></td>
+                            <td><span class="price-tag price-high">较高</span></td>
+                            <td><span class="price-tag price-low">中低</span></td>
+                            <td><span class="price-tag price-low">低</span></td>
+                            <td><span class="price-tag price-free">免费(自部署)</span></td>
+                        </tr>
+                        <tr>
+                            <td class="dim-label">上下文长度</td>
+                            <td>200K</td>
+                            <td>128K</td>
+                            <td>1M</td>
+                            <td>128K</td>
+                            <td>128K</td>
+                        </tr>
+                        <tr>
+                            <td class="dim-label">推理能力</td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9733;&#9733;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9733;&#9733;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9733;&#9734;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9733;&#9733;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9734;&#9734;</span></td>
+                        </tr>
+                        <tr>
+                            <td class="dim-label">多模态</td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9733;&#9734;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9733;&#9733;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9733;&#9733;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9734;&#9734;</span></td>
+                            <td><span class="score-star">&#9733;&#9733;&#9733;&#9734;&#9734;</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 雷达图 -->
+    <section id="radar" class="radar-section">
+        <div class="container">
+            <h2 class="section-title">能力雷达图</h2>
+            <p class="section-desc">选择模型查看各维度能力分布</p>
+            <div class="radar-controls">
+                <button class="radar-btn active" data-target="claude" style="--btn-color:#d97706">Claude</button>
+                <button class="radar-btn" data-target="gpt" style="--btn-color:#10b981">GPT-4o</button>
+                <button class="radar-btn" data-target="gemini" style="--btn-color:#3b82f6">Gemini</button>
+                <button class="radar-btn" data-target="deepseek" style="--btn-color:#8b5cf6">DeepSeek</button>
+                <button class="radar-btn" data-target="llama" style="--btn-color:#ef4444">Llama 4</button>
+                <button class="radar-btn" data-target="all" style="--btn-color:#6b7280">全部对比</button>
+            </div>
+            <div class="radar-container">
+                <canvas id="radarCanvas" width="500" height="500"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- 场景推荐 -->
+    <section id="recommend" class="recommend-section">
+        <div class="container">
+            <h2 class="section-title">场景推荐</h2>
+            <p class="section-desc">根据使用场景选择最合适的模型</p>
+            <div class="recommend-grid">
+                <div class="recommend-card">
+                    <div class="recommend-icon">&#128187;</div>
+                    <h3>软件开发 & 代码</h3>
+                    <p>代码生成、调试、重构、代码审查</p>
+                    <div class="recommend-pick">
+                        <span class="pick-label">首选</span>
+                        <span class="pick-model claude-text">Claude</span>
+                    </div>
+                </div>
+                <div class="recommend-card">
+                    <div class="recommend-icon">&#127758;</div>
+                    <h3>通用对话 & 创作</h3>
+                    <p>日常问答、内容创作、文案撰写</p>
+                    <div class="recommend-pick">
+                        <span class="pick-label">首选</span>
+                        <span class="pick-model gpt-text">GPT-4o</span>
+                    </div>
+                </div>
+                <div class="recommend-card">
+                    <div class="recommend-icon">&#128196;</div>
+                    <h3>长文档分析</h3>
+                    <p>超长文档阅读、大型数据分析</p>
+                    <div class="recommend-pick">
+                        <span class="pick-label">首选</span>
+                        <span class="pick-model gemini-text">Gemini</span>
+                    </div>
+                </div>
+                <div class="recommend-card">
+                    <div class="recommend-icon">&#128176;</div>
+                    <h3>预算有限项目</h3>
+                    <p>高性价比需求、中文优先场景</p>
+                    <div class="recommend-pick">
+                        <span class="pick-label">首选</span>
+                        <span class="pick-model deepseek-text">DeepSeek</span>
+                    </div>
+                </div>
+                <div class="recommend-card">
+                    <div class="recommend-icon">&#128274;</div>
+                    <h3>私有化部署</h3>
+                    <p>本地运行、数据隐私、定制微调</p>
+                    <div class="recommend-pick">
+                        <span class="pick-label">首选</span>
+                        <span class="pick-model llama-text">Llama 4</span>
+                    </div>
+                </div>
+                <div class="recommend-card">
+                    <div class="recommend-icon">&#128300;</div>
+                    <h3>科学研究 & 推理</h3>
+                    <p>数学推理、科学分析、逻辑推演</p>
+                    <div class="recommend-pick">
+                        <span class="pick-label">首选</span>
+                        <span class="pick-model gpt-text">o3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 总结 -->
+    <section id="summary" class="summary-section">
+        <div class="container">
+            <h2 class="section-title">评测总结</h2>
+            <div class="summary-content">
+                <div class="summary-card">
+                    <h3>市场格局</h3>
+                    <p>当前大模型格局呈现<strong>闭源与开源并行</strong>的趋势。闭源模型（Claude、GPT、Gemini）在综合能力和安全性上领先，开源模型（DeepSeek、Llama）则在成本、可控性和社区生态上占优。</p>
+                </div>
+                <div class="summary-card">
+                    <h3>技术趋势</h3>
+                    <p>多模态、长上下文、Agent 能力成为核心竞争维度。推理能力（如 o3、R1）是 2025-2026 年的最大技术突破点，MoE 架构在效率优化上展现巨大潜力。</p>
+                </div>
+                <div class="summary-card">
+                    <h3>选择建议</h3>
+                    <ul class="summary-list">
+                        <li><strong>追求代码和安全</strong> &rarr; Claude</li>
+                        <li><strong>追求生态和通用性</strong> &rarr; GPT-4o / o3</li>
+                        <li><strong>追求长文档和 Google 集成</strong> &rarr; Gemini</li>
+                        <li><strong>追求性价比和中文能力</strong> &rarr; DeepSeek</li>
+                        <li><strong>追求本地部署和定制</strong> &rarr; Llama 4</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>2025-2026 全球大模型评测报告 | 数据更新于 2026 年 3 月</p>
+            <p class="footer-note">评测数据基于公开基准测试及实际使用体验综合评定，仅供参考</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
